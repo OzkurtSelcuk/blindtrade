@@ -1,0 +1,23 @@
+# Her push ve pull request'te oyun motoru, kural ve günlük meydan okuma testlerini çalıştırır.
+# Günlük testler Binance'in herkese açık piyasa verisini kullanır (internet gerekir).
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: npm test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm test
