@@ -1,5 +1,7 @@
 # BlindTrade
 
+[![Tests](https://github.com/OzkurtSelcuk/blindtrade/actions/workflows/tests.yml/badge.svg)](https://github.com/OzkurtSelcuk/blindtrade/actions/workflows/tests.yml)
+
 İndikatör bilmeyen trader'lar için sade dilde teknik analiz aracı.
 Kripto paraların grafiğini çizer, RSI, MACD, EMA, Bollinger ve hacim göstergelerini hesaplar
 ve sonucu "Aşırı alım bölgesi, geri çekilme ihtimali artıyor" gibi anlaşılır cümlelerle anlatır.
